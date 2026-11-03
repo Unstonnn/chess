@@ -237,7 +237,7 @@ class Game:
                                     inp = int(inp)
                                     if inp >= 0 and inp <= 20:
                                         self.stockfish.set_skill_level(inp)
-                                        self.stockfish.set_depth(inp if inp < 15 else 15)
+                                        self.stockfish.set_depth(min(15,max(1,inp)))
                                     else:
                                         input("Number out of range")
                                 except:
@@ -1156,7 +1156,7 @@ class Pawn:
 # -------------------------------- Main program ------------------------------- #
 
 if __name__ == "__main__":
-    game = Game(True)
+    game = Game()
 
 # Boards for tests:
 # game = Game([[Rook(False), Knight(False), Bishop(False), King(False), Queen(False), Bishop(False), Knight(False), Rook(False)]] + [[Pawn(False) for i in range(8)]] + [[0 for i in range(8)]] + [[0,0,0,0,0,0,0,0]] + [[0 for i in range(8)] for j in range(2)] + [[Pawn(True) for i in range(8)]] + [[Rook(True), Knight(True), Bishop(True), King(True), Queen(True), Bishop(True), Knight(True), Rook(True)]])
