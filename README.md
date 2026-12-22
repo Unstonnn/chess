@@ -1,6 +1,6 @@
 # Chess
 
-A chess game built in Python with Pygame. Play locally or against Stockfish, choose your promotion and clock settings, and review previous positions during a game.
+A chess game built in Python with Pygame. Play locally or against Stockfish, choose your promotion and clock settings, and review previous positions during a game. The project is also introduced in a short [video presentation](https://tube-sciences-technologies.apps.education.fr/w/kQV4gdpZkubAsDKm8bCi5m).
 
 ## Features
 
